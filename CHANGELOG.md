@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-16 16:35 ET — Docs: README refreshed to current state (README v1.0)
+
+- **Why:** James asked Dec 16 for every README/CHANGELOG to be current so another AI can take over the project cold.
+- **Files changed:** README.md (rewritten: purpose, status, `lead-magnets/` folder and the listing-audit PDF, how assets are added and linked by raw URL), CHANGELOG.md (this entry)
+- **Tests:** docs only, none run
+- **Open items:** which posting tool/bot consumes the files is not recorded here
+
 ## 2026-12-14 ET — CTO-106: CLAUDE.md deploy-when-possible rule + GROK PROMPT handoff
 
 ## 2026-12-14 ET — CTO-106: added CLAUDE.md Claude offload/handoff rules
